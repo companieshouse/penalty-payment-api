@@ -1,6 +1,6 @@
 module github.com/companieshouse/penalty-payment-api
 
-go 1.26.6
+go 1.27.5
 
 require (
 	github.com/Shopify/sarama v1.24.0
@@ -27,7 +27,7 @@ require (
 	gopkg.in/yaml.v2 v2.4.0
 )
 
-replace github.com/klauspost/compress => github.com/klauspost/compress v1.18.7
+replace github.com/klauspost/compress => github.com/klauspost/compress v1.20.2
 
 require (
 	dario.cat/mergo v1.0.2 // indirect
