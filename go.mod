@@ -1,6 +1,6 @@
 module github.com/companieshouse/penalty-payment-api
 
-go 1.27.5
+go 1.26.12
 
 require (
 	github.com/Shopify/sarama v1.24.0
